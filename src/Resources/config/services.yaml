@@ -1,0 +1,9 @@
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+        public: false
+
+    # The versions of each entity are an application's own service
+    # (AbstractVersionService); what is shared is registered here.
+    Wexample\SymfonyVersions\Service\VersionChoiceService: ~
