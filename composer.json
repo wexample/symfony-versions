@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-versions",
   "description": "Entities kept in versions: a lineage numbered major.minor, a draft until published — frozen from then on —, the next version or a copy made from any, an export brought in as a version, a lineage put away",
-  "version": "1.0.1",
+  "version": "2.0.0",
   "type": "symfony-bundle",
   "license": "MIT",
   "require": {
