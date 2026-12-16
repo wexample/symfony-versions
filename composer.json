@@ -1,12 +1,12 @@
 {
   "name": "wexample/symfony-versions",
   "description": "Entities kept in versions: a lineage numbered major.minor, a draft until published — frozen from then on —, the next version or a copy made from any, an export brought in as a version, a lineage put away",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "type": "symfony-bundle",
   "license": "MIT",
   "require": {
     "php": ">=8.5",
-    "wexample/symfony-helpers": ">=19.3.0",
+    "wexample/symfony-helpers": ">=20.0.0",
     "wexample/symfony-entity-transfer": ">=3.0.6",
     "doctrine/orm": "^3.0",
     "symfony/uid": "^7.4|^8.0"
